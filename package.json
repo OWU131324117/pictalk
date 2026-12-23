@@ -1,0 +1,21 @@
+{
+  "name": "pictalk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "言葉が絵になる、会話が変わる。",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "openai": "^7.71.0",
+    "socket.io": "^4.8.1"
+  }
+}

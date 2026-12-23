@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f7ff">
+  <meta name="description" content="言葉が絵になる、会話が変わる。AIイラストで遊ぶPicTalk。">
+  <title>PicTalk — 言葉が絵になる、会話が変わる。</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/socket.io/socket.io.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" data-action="home" aria-label="PicTalk ホーム">
+      <span class="brand-mark" aria-hidden="true"><span>✦</span></span>
+      <span class="brand-word">Pic<span>Talk</span></span>
+    </a>
+    <div class="topbar-right">
+      <span class="online-indicator"><i></i><span id="ai-status">AIを確認中</span></span>
+      <button class="nav-reports" type="button" data-action="reports"><span aria-hidden="true">▤</span> 振り返り</button>
+    </div>
+  </header>
+  <main id="app" class="app-shell" aria-live="polite"></main>
+  <footer class="site-footer">
+    <span>PicTalk <b>·</b> 言葉が絵になる、会話が変わる。</span>
+    <span>振り返りはこのブラウザーに7日間保存</span>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="dialog-root"></div>
+</body>
+</html>
